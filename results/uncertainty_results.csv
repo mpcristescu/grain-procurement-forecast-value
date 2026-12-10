@@ -1,0 +1,49 @@
+kind,panel,series,model,comparison,block_months,n_months,replicates,estimate,low,high,unit
+cost,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,jit,6,36,3000,-3.3161195781567625,-12.940646626052278,15.758481164095395,% of matched JIT expenditure
+cost,eu,equal_series,lgbm,jit,6,36,3000,-3.3161195781567625,-12.940646626052278,15.758481164095395,% of matched JIT expenditure
+cost,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,jit,12,36,3000,-3.3161195781567625,-5.908798932657347,13.054287948323944,% of matched JIT expenditure
+cost,eu,equal_series,lgbm,jit,12,36,3000,-3.3161195781567625,-5.908798932657347,13.054287948323944,% of matched JIT expenditure
+cost,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,cal2,6,36,3000,-1.905212464718054,-11.747680311713523,15.52425405582714,% of matched JIT expenditure
+cost,eu,equal_series,lgbm,cal2,6,36,3000,-1.905212464718054,-11.747680311713523,15.52425405582714,% of matched JIT expenditure
+cost,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,cal2,12,36,3000,-1.905212464718054,-5.207726730309332,12.938241253774214,% of matched JIT expenditure
+cost,eu,equal_series,lgbm,cal2,12,36,3000,-1.905212464718054,-5.207726730309332,12.938241253774214,% of matched JIT expenditure
+cost,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,seasonal,6,36,3000,-1.1333744120689435,-17.229144704149277,19.831100624181154,% of matched JIT expenditure
+cost,eu,equal_series,lgbm,seasonal,6,36,3000,-1.1333744120689435,-17.229144704149277,19.831100624181154,% of matched JIT expenditure
+cost,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,seasonal,12,36,3000,-1.1333744120689435,-9.86980363526571,17.248358521453927,% of matched JIT expenditure
+cost,eu,equal_series,lgbm,seasonal,12,36,3000,-1.1333744120689435,-9.86980363526571,17.248358521453927,% of matched JIT expenditure
+forecast,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,rw,6,34,3000,-0.9072770355597541,-1.4393602610630094,0.019725868809485535,MASE gain
+forecast,eu,equal_series,lgbm,rw,6,34,3000,-0.9072770355597541,-1.4393602610630094,0.019725868809485535,MASE gain
+forecast,eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,lgbm,rw,12,34,3000,-0.9072770355597541,-1.303558983838713,0.05387976616557368,MASE gain
+forecast,eu,equal_series,lgbm,rw,12,34,3000,-0.9072770355597541,-1.303558983838713,0.05387976616557368,MASE gain
+cost,wb,maize,lgbm,jit,6,72,3000,1.100290113947652,-13.301735152061779,14.839480332747758,% of matched JIT expenditure
+cost,wb,srw,lgbm,jit,6,72,3000,0.7573036491152032,-13.375806861940463,10.811023292150994,% of matched JIT expenditure
+cost,wb,thai5,lgbm,jit,6,72,3000,-0.8538951841359765,-10.199002289994626,10.802954908717545,% of matched JIT expenditure
+cost,wb,equal_series,lgbm,jit,6,72,3000,0.33456619297562623,-7.037019119110259,7.064861898037126,% of matched JIT expenditure
+cost,wb,maize,lgbm,jit,12,72,3000,1.100290113947652,-5.518079651998317,8.950195150398033,% of matched JIT expenditure
+cost,wb,srw,lgbm,jit,12,72,3000,0.7573036491152032,-4.90021337506773,6.342966752188489,% of matched JIT expenditure
+cost,wb,thai5,lgbm,jit,12,72,3000,-0.8538951841359765,-8.83346531568043,6.291566124133175,% of matched JIT expenditure
+cost,wb,equal_series,lgbm,jit,12,72,3000,0.33456619297562623,-3.2756645428169895,3.9739492610878444,% of matched JIT expenditure
+cost,wb,maize,lgbm,hist100_1,6,72,3000,1.5086974243396036,-13.632837807707691,17.210289030548534,% of matched JIT expenditure
+cost,wb,srw,lgbm,hist100_1,6,72,3000,0.9010594871318482,-11.15049918156538,11.959884337930701,% of matched JIT expenditure
+cost,wb,thai5,lgbm,hist100_1,6,72,3000,-0.011028328611895214,-8.031310012143692,12.039294878203176,% of matched JIT expenditure
+cost,wb,equal_series,lgbm,hist100_1,6,72,3000,0.7995761942865189,-6.003493226973483,9.198203974344874,% of matched JIT expenditure
+cost,wb,maize,lgbm,hist100_1,12,72,3000,1.5086974243396036,-6.993888537280311,11.35030865730646,% of matched JIT expenditure
+cost,wb,srw,lgbm,hist100_1,12,72,3000,0.9010594871318482,-5.514424270092017,7.569324713600358,% of matched JIT expenditure
+cost,wb,thai5,lgbm,hist100_1,12,72,3000,-0.011028328611895214,-7.002927843397797,9.165692508081603,% of matched JIT expenditure
+cost,wb,equal_series,lgbm,hist100_1,12,72,3000,0.7995761942865189,-3.003631166049405,5.70334783238964,% of matched JIT expenditure
+cost,wb,maize,lgbm,rw,6,72,3000,1.100290113947652,-13.301735152061779,14.839480332747758,% of matched JIT expenditure
+cost,wb,srw,lgbm,rw,6,72,3000,0.7573036491152032,-13.375806861940463,10.811023292150994,% of matched JIT expenditure
+cost,wb,thai5,lgbm,rw,6,72,3000,-0.8538951841359765,-10.199002289994626,10.802954908717545,% of matched JIT expenditure
+cost,wb,equal_series,lgbm,rw,6,72,3000,0.33456619297562623,-7.037019119110259,7.064861898037126,% of matched JIT expenditure
+cost,wb,maize,lgbm,rw,12,72,3000,1.100290113947652,-5.518079651998317,8.950195150398033,% of matched JIT expenditure
+cost,wb,srw,lgbm,rw,12,72,3000,0.7573036491152032,-4.90021337506773,6.342966752188489,% of matched JIT expenditure
+cost,wb,thai5,lgbm,rw,12,72,3000,-0.8538951841359765,-8.83346531568043,6.291566124133175,% of matched JIT expenditure
+cost,wb,equal_series,lgbm,rw,12,72,3000,0.33456619297562623,-3.2756645428169895,3.9739492610878444,% of matched JIT expenditure
+forecast,wb,maize,lgbm,rw,6,70,3000,0.1521930264463828,-0.24044558427395443,0.5486774465004909,MASE gain
+forecast,wb,srw,lgbm,rw,6,70,3000,0.36804763392776646,0.11989898906665873,0.7252832174402815,MASE gain
+forecast,wb,thai5,lgbm,rw,6,70,3000,-0.03846918749655881,-0.33998984401658355,0.13742557790771778,MASE gain
+forecast,wb,equal_series,lgbm,rw,6,70,3000,0.16059049095919684,-0.005003976703828164,0.2911726520305643,MASE gain
+forecast,wb,maize,lgbm,rw,12,70,3000,0.1521930264463828,-0.30041409890484383,0.624766439046836,MASE gain
+forecast,wb,srw,lgbm,rw,12,70,3000,0.36804763392776646,0.17278178639441039,0.6697430216007055,MASE gain
+forecast,wb,thai5,lgbm,rw,12,70,3000,-0.03846918749655881,-0.3311539982194099,0.12154880593501446,MASE gain
+forecast,wb,equal_series,lgbm,rw,12,70,3000,0.16059049095919684,0.02073151361198404,0.301836583746932,MASE gain

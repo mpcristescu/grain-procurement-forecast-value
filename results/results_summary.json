@@ -1,0 +1,197 @@
+{
+  "protocol_sha256": "234994358a10cfa227e7cf6606c07ddc35460187aff732cfb361117903bf563c",
+  "validation_selection_sha256": "58b968a5451a145521259198352fb0aba8e44c295e9d7b56de808120c476332e",
+  "selection": {
+    "wb": {
+      "tree": "tree_a",
+      "simple": "hist100_1",
+      "naive": "rw",
+      "validation_tree_mase": {
+        "tree_a": 1.6682471736132758,
+        "tree_b": 1.852784630235652
+      },
+      "validation_cost_ratio": {
+        "cal1": 1.000744948771901,
+        "cal2": 1.0050458418553252,
+        "cal3": 1.0050458418553252,
+        "hist100_1": 0.9977451623898038,
+        "hist100_2": 0.9989689215615417,
+        "hist90_1": 1.0000354057038914,
+        "hist90_2": 0.999678389166793,
+        "jit": 1.0,
+        "rw": 1.0,
+        "seasonal": 1.001072866991615
+      }
+    },
+    "eu": {
+      "tree": "tree_b",
+      "simple": "cal2",
+      "naive": "seasonal",
+      "validation_tree_mase": {
+        "tree_a": 4.496475438288588,
+        "tree_b": 4.413014540122924
+      },
+      "validation_cost_ratio": {
+        "cal1": 0.9962187855556107,
+        "cal2": 0.9795159337452382,
+        "cal3": 0.9795159337452382,
+        "hist100_1": 0.9960637503088979,
+        "hist100_2": 0.9882560704494926,
+        "hist90_1": 1.0,
+        "hist90_2": 1.0,
+        "jit": 1.0,
+        "rw": 1.0,
+        "seasonal": 0.9925872108186382
+      }
+    }
+  },
+  "reference_prices_and_scales": {
+    "wb": {
+      "reference_price": {
+        "maize": 114.45,
+        "srw": 152.7,
+        "thai5": 301.9
+      },
+      "mase_denominator": {
+        "maize": 6.582958199356914,
+        "srw": 9.75112540192926,
+        "thai5": 14.363987138263669
+      }
+    },
+    "eu": {
+      "reference_price": {
+        "RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means": 163.35250000000002
+      },
+      "mase_denominator": {
+        "RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means": 7.601531914893616
+      }
+    }
+  },
+  "heldout_predictions": 19656,
+  "decisions": 136728,
+  "llp_clipped": 0,
+  "ets_fallback": 0,
+  "policy_fallbacks": 0,
+  "representative": [
+    {
+      "panel": "wb",
+      "series": "maize",
+      "policy": "rw",
+      "saving_jit_pct": 0.0,
+      "gain_naive_pp": 0.0,
+      "gain_simple_pp": 0.40840731039195355,
+      "oracle_headroom_pct": 4.426746228218982,
+      "cost_per_tonne": 231.7097222222222
+    },
+    {
+      "panel": "wb",
+      "series": "maize",
+      "policy": "lgbm",
+      "saving_jit_pct": 1.1002901139476475,
+      "gain_naive_pp": 1.1002901139476475,
+      "gain_simple_pp": 1.5086974243396012,
+      "oracle_headroom_pct": 4.426746228218982,
+      "cost_per_tonne": 229.16024305555555
+    },
+    {
+      "panel": "wb",
+      "series": "maize",
+      "policy": "oracle",
+      "saving_jit_pct": 4.426746228218982,
+      "gain_naive_pp": 4.426746228218982,
+      "gain_simple_pp": 4.835153538610935,
+      "oracle_headroom_pct": 4.426746228218982,
+      "cost_per_tonne": 221.45252083333332
+    },
+    {
+      "panel": "wb",
+      "series": "srw",
+      "policy": "rw",
+      "saving_jit_pct": 0.0,
+      "gain_naive_pp": 0.0,
+      "gain_simple_pp": 0.14375583801664113,
+      "oracle_headroom_pct": 4.5736093263767374,
+      "cost_per_tonne": 269.12916666666666
+    },
+    {
+      "panel": "wb",
+      "series": "srw",
+      "policy": "lgbm",
+      "saving_jit_pct": 0.7573036491152018,
+      "gain_naive_pp": 0.7573036491152018,
+      "gain_simple_pp": 0.9010594871318429,
+      "oracle_headroom_pct": 4.5736093263767374,
+      "cost_per_tonne": 267.0910416666667
+    },
+    {
+      "panel": "wb",
+      "series": "srw",
+      "policy": "oracle",
+      "saving_jit_pct": 4.5736093263767374,
+      "gain_naive_pp": 4.5736093263767374,
+      "gain_simple_pp": 4.717365164393379,
+      "oracle_headroom_pct": 4.5736093263767374,
+      "cost_per_tonne": 256.82025
+    },
+    {
+      "panel": "wb",
+      "series": "thai5",
+      "policy": "rw",
+      "saving_jit_pct": 0.0,
+      "gain_naive_pp": 0.0,
+      "gain_simple_pp": 0.8428668555240846,
+      "oracle_headroom_pct": 3.215008498583577,
+      "cost_per_tonne": 490.27777777777777
+    },
+    {
+      "panel": "wb",
+      "series": "thai5",
+      "policy": "lgbm",
+      "saving_jit_pct": -0.8538951841359773,
+      "gain_naive_pp": -0.8538951841359773,
+      "gain_simple_pp": -0.01102832861189274,
+      "oracle_headroom_pct": 3.215008498583577,
+      "cost_per_tonne": 494.4642361111111
+    },
+    {
+      "panel": "wb",
+      "series": "thai5",
+      "policy": "oracle",
+      "saving_jit_pct": 3.215008498583577,
+      "gain_naive_pp": 3.215008498583577,
+      "gain_simple_pp": 4.0578753541076615,
+      "oracle_headroom_pct": 3.215008498583577,
+      "cost_per_tonne": 474.5153055555555
+    },
+    {
+      "panel": "eu",
+      "series": "RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means",
+      "policy": "rw",
+      "saving_jit_pct": 0.0,
+      "gain_naive_pp": 2.1827451660878148,
+      "gain_simple_pp": 1.410907113438707,
+      "oracle_headroom_pct": 1.3357094344990732,
+      "cost_per_tonne": 205.64993981481481
+    },
+    {
+      "panel": "eu",
+      "series": "RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means",
+      "policy": "lgbm",
+      "saving_jit_pct": -3.316119578156758,
+      "gain_naive_pp": -1.1333744120689433,
+      "gain_simple_pp": -1.905212464718051,
+      "oracle_headroom_pct": 1.3357094344990732,
+      "cost_per_tonne": 212.46953773148147
+    },
+    {
+      "panel": "eu",
+      "series": "RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means",
+      "policy": "oracle",
+      "saving_jit_pct": 1.3357094344990732,
+      "gain_naive_pp": 3.518454600586888,
+      "gain_simple_pp": 2.7466165479377804,
+      "oracle_headroom_pct": 1.3357094344990732,
+      "cost_per_tonne": 202.90305416666666
+    }
+  ]
+}

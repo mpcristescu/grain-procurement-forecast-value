@@ -1,0 +1,109 @@
+{
+  "wb": {
+    "sheets": {
+      "Mismatch Details": [
+        156,
+        7
+      ],
+      "Monthly Prices": [
+        809,
+        89
+      ],
+      "Monthly Indices": [
+        1362,
+        81
+      ],
+      "Description": [
+        413,
+        87
+      ],
+      "Index Weights": [
+        92,
+        251
+      ]
+    },
+    "header_row_1_based": 5,
+    "units_row_1_based": 6,
+    "raw_rows": 803,
+    "missing_period_rows": 0,
+    "first_month": "1960-01",
+    "last_month": "2026-11",
+    "workbook_version": "Updated on December 02, 2026",
+    "definitions_providers": {
+      "maize": "Bloomberg Finance L.P.; US Department of Agriculture; World Bank.",
+      "srw": "Bloomberg Finance L.P.; US Department of Agriculture; World Bank.",
+      "thai5": "Bloomberg Finance L.P.; US Department of Agricuture; World Bank.",
+      "soybeans": "S&P Global (formerly Markit Group Limited and earlier IHS Markit Agribusiness UK Ltd); Bloomberg Finance L.P.; ISTA Mielke GmbH, Oil World; US Department of Agriculture; World Bank.",
+      "hrw": "Bloomberg Finance L.P.; US Department of Agriculture; World Bank.",
+      "barley": "Bloomberg Finance L.P.; US Department of Agriculture; World Bank.",
+      "sorghum": "US Department of Agriculture; World Bank.",
+      "thai25": "Bloomberg Finance L.P.; US Department of Agricuture; World Bank.",
+      "thaia1": "Bloomberg Finance L.P.; US Department of Agricuture; World Bank.",
+      "viet5": "Bloomberg Finance L.P.; US Department of Agricuture; World Bank."
+    },
+    "workbook_comparison_flags": {
+      "Barley": 71,
+      "Sorghum": 71,
+      "Fish meal": 1,
+      "Groundnut oil **": 1,
+      "Liquefied natural gas, Japan": 1,
+      "Natural gas index": 1,
+      "Palm kernel oil": 1,
+      "Rapeseed oil": 1,
+      "Soybean meal": 1,
+      "Soybean oil": 1,
+      "Soybeans": 1,
+      "Sunflower oil": 1
+    }
+  },
+  "eu": {
+    "source_counts": {
+      "ec_bulk_DE.json": 20462,
+      "ec_bulk_FR.json": 5913,
+      "ec_bulk_PL.json": 7608,
+      "ec_bulk_RO.json": 8396
+    },
+    "records": 42379,
+    "exact_duplicate_rows": 0,
+    "quarantined_conflicting_rows": 1234,
+    "homogeneous_weekly_records": 11774,
+    "max_committee_lag_days": 4,
+    "record_keys": [
+      "memberStateCode",
+      "productName",
+      "marketName",
+      "stageName",
+      "unit",
+      "beginDate",
+      "endDate"
+    ],
+    "cross_filter_check": {
+      "ec_sample_DE_2025.json": {
+        "rows": 189,
+        "matched": 189,
+        "unmatched": 0
+      },
+      "ec_sample_FR_2025.json": {
+        "rows": 73,
+        "matched": 73,
+        "unmatched": 0
+      },
+      "ec_sample_PL_2025.json": {
+        "rows": 79,
+        "matched": 79,
+        "unmatched": 0
+      },
+      "ec_sample_RO_2025.json": {
+        "rows": 138,
+        "matched": 138,
+        "unmatched": 0
+      }
+    },
+    "provisional_candidates": [
+      "RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means"
+    ],
+    "excluded_price_codes": {
+      "€,00": 32
+    }
+  }
+}

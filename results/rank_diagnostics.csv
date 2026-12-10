@@ -1,0 +1,701 @@
+panel,series,rate,capacity,model,common_origins,mean_mase,gain_vs_rw_pct,gain_vs_selected_naive_pp,saving_jit_pct,total_cost,paired_reversals,rank_rho,naive_policy
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,blend,34,2.7291956314031007,-27.037672461524274,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,ets,34,1.9447522747116386,9.47633080937932,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,lgbm,34,3.0556127052247413,-42.231623687616526,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,mean12,34,4.943899571372509,-130.12696019442174,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,ridge,34,3.1740047787698766,-47.742497766414346,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,rw,34,2.1483356696649873,0.0,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,0,seasonal,34,6.719636894985049,-212.78337877399355,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,blend,34,2.7291956314031007,-27.037672461524274,-0.39588128757184143,-1.2225737700123982,749390.9833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,ets,34,1.9447522747116386,9.47633080937932,0.5591441605405173,-0.2675483219000394,742320.55,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,lgbm,34,3.0556127052247413,-42.231623687616526,-0.4564278109508476,-1.2831202933914043,749839.2333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,mean12,34,4.943899571372509,-130.12696019442174,0.8266924824405567,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,ridge,34,3.1740047787698766,-47.742497766414346,-0.13516991646200757,-0.9618623989025643,747460.8333333334,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,rw,34,2.1483356696649873,0.0,0.8266924824405567,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,1,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-0.8266924824405567,746460.1166666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,blend,34,2.7291956314031007,-27.037672461524274,-0.5772507114807484,-2.205088848055289,756664.9333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,ets,34,1.9447522747116386,9.47633080937932,1.2262837782120126,-0.4015543583625281,743312.65,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,lgbm,34,3.0556127052247413,-42.231623687616526,-1.0766295214852597,-2.7044676580598,760362.0333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,mean12,34,4.943899571372509,-130.12696019442174,1.6278381365745407,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,ridge,34,3.1740047787698766,-47.742497766414346,-0.21532905600304128,-1.843167192577582,753985.4833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,rw,34,2.1483356696649873,0.0,1.6278381365745407,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,2,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.6278381365745407,752391.3166666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,blend,34,2.7291956314031007,-27.037672461524274,-0.5772507114807484,-2.205088848055289,756664.9333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,ets,34,1.9447522747116386,9.47633080937932,1.2262837782120126,-0.4015543583625281,743312.65,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,lgbm,34,3.0556127052247413,-42.231623687616526,-1.0766295214852597,-2.7044676580598,760362.0333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,mean12,34,4.943899571372509,-130.12696019442174,1.6278381365745407,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,ridge,34,3.1740047787698766,-47.742497766414346,-0.21532905600304128,-1.843167192577582,753985.4833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,rw,34,2.1483356696649873,0.0,1.6278381365745407,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,3,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.6278381365745407,752391.3166666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,blend,34,2.7291956314031007,-27.037672461524274,-0.5772507114807484,-2.205088848055289,756664.9333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,ets,34,1.9447522747116386,9.47633080937932,1.2262837782120126,-0.4015543583625281,743312.65,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,lgbm,34,3.0556127052247413,-42.231623687616526,-1.0766295214852597,-2.7044676580598,760362.0333333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,mean12,34,4.943899571372509,-130.12696019442174,1.6278381365745407,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,ridge,34,3.1740047787698766,-47.742497766414346,-0.21532905600304128,-1.843167192577582,753985.4833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,rw,34,2.1483356696649873,0.0,1.6278381365745407,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.0,6,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.6278381365745407,752391.3166666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,blend,34,2.7291956314031007,-27.037672461524274,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,ets,34,1.9447522747116386,9.47633080937932,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,lgbm,34,3.0556127052247413,-42.231623687616526,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,mean12,34,4.943899571372509,-130.12696019442174,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,ridge,34,3.1740047787698766,-47.742497766414346,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,rw,34,2.1483356696649873,0.0,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,0,seasonal,34,6.719636894985049,-212.78337877399355,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,blend,34,2.7291956314031007,-27.037672461524274,-0.5172362073297565,-1.4763158749607517,751269.5370833334,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,ets,34,1.9447522747116386,9.47633080937932,0.8459716368522398,-0.11310803077875534,741177.1670833334,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,lgbm,34,3.0556127052247413,-42.231623687616526,-0.4060507734883057,-1.3651304411193008,750446.3870833333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,mean12,34,4.943899571372509,-130.12696019442174,0.9590796676309952,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,ridge,34,3.1740047787698766,-47.742497766414346,-0.43758004629720193,-1.396659713928197,750679.8108333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,rw,34,2.1483356696649873,0.0,0.9590796676309952,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,1,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-0.9590796676309952,747440.2316666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,blend,34,2.7291956314031007,-27.037672461524274,-0.7394409350823465,-2.7125730579519645,760422.0408333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,ets,34,1.9447522747116386,9.47633080937932,1.689638926378563,-0.28349319649105514,742438.59625,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,lgbm,34,3.0556127052247413,-42.231623687616526,-0.8654133292445174,-2.8385454521141353,761354.6645833333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,mean12,34,4.943899571372509,-130.12696019442174,1.973132122869618,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,ridge,34,3.1740047787698766,-47.742497766414346,-0.5696067551144894,-2.5427388779841076,759164.6908333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,rw,34,2.1483356696649873,0.0,1.973132122869618,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,2,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.973132122869618,754947.6654166667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,blend,34,2.7291956314031007,-27.037672461524274,-0.7394409350823465,-2.7125730579519645,760422.0408333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,ets,34,1.9447522747116386,9.47633080937932,1.689638926378563,-0.28349319649105514,742438.59625,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,lgbm,34,3.0556127052247413,-42.231623687616526,-0.8654133292445174,-2.8385454521141353,761354.6645833333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,mean12,34,4.943899571372509,-130.12696019442174,1.973132122869618,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,ridge,34,3.1740047787698766,-47.742497766414346,-0.5696067551144894,-2.5427388779841076,759164.6908333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,rw,34,2.1483356696649873,0.0,1.973132122869618,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,3,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.973132122869618,754947.6654166667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,blend,34,2.7291956314031007,-27.037672461524274,-0.7394409350823465,-2.7125730579519645,760422.0408333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,ets,34,1.9447522747116386,9.47633080937932,1.689638926378563,-0.28349319649105514,742438.59625,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,lgbm,34,3.0556127052247413,-42.231623687616526,-0.8654133292445174,-2.8385454521141353,761354.6645833333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,mean12,34,4.943899571372509,-130.12696019442174,1.973132122869618,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,ridge,34,3.1740047787698766,-47.742497766414346,-0.5696067551144894,-2.5427388779841076,759164.6908333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,rw,34,2.1483356696649873,0.0,1.973132122869618,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.005,6,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.973132122869618,754947.6654166667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,blend,34,2.7291956314031007,-27.037672461524274,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,ets,34,1.9447522747116386,9.47633080937932,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,lgbm,34,3.0556127052247413,-42.231623687616526,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,mean12,34,4.943899571372509,-130.12696019442174,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,ridge,34,3.1740047787698766,-47.742497766414346,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,rw,34,2.1483356696649873,0.0,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,0,seasonal,34,6.719636894985049,-212.78337877399355,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,blend,34,2.7291956314031007,-27.037672461524274,-0.5100001717679721,-1.6014670245894056,752196.0808333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,ets,34,1.9447522747116386,9.47633080937932,0.8203734244818647,-0.27109342833956895,742346.7958333334,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,lgbm,34,3.0556127052247413,-42.231623687616526,-0.48913171332794014,-1.5805985661493738,752041.5833333334,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,mean12,34,4.943899571372509,-130.12696019442174,1.0914668528214335,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,ridge,34,3.1740047787698766,-47.742497766414346,-0.5090620889908074,-1.600528941812241,752189.1358333334,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,rw,34,2.1483356696649873,0.0,1.0914668528214335,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,1,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.0914668528214335,748420.3466666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,blend,34,2.7291956314031007,-27.037672461524274,-1.0094981837956534,-3.192243349883468,763973.2308333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,ets,34,1.9447522747116386,9.47633080937932,1.7074229902589577,-0.4753221758288571,743858.7825,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,lgbm,34,3.0556127052247413,-42.231623687616526,-1.1333744120689433,-3.316119578156758,764890.3358333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,mean12,34,4.943899571372509,-130.12696019442174,2.1827451660878148,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,ridge,34,3.1740047787698766,-47.742497766414346,-0.8754671588070553,-3.05821232489487,762980.9458333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,rw,34,2.1483356696649873,0.0,2.1827451660878148,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,2,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.1827451660878148,756499.5141666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,blend,34,2.7291956314031007,-27.037672461524274,-1.0094981837956534,-3.192243349883468,763973.2308333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,ets,34,1.9447522747116386,9.47633080937932,1.7074229902589577,-0.4753221758288571,743858.7825,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,lgbm,34,3.0556127052247413,-42.231623687616526,-1.1333744120689433,-3.316119578156758,764890.3358333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,mean12,34,4.943899571372509,-130.12696019442174,2.1827451660878148,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,ridge,34,3.1740047787698766,-47.742497766414346,-0.8754671588070553,-3.05821232489487,762980.9458333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,rw,34,2.1483356696649873,0.0,2.1827451660878148,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,3,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.1827451660878148,756499.5141666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,blend,34,2.7291956314031007,-27.037672461524274,-1.0094981837956534,-3.192243349883468,763973.2308333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,ets,34,1.9447522747116386,9.47633080937932,1.7074229902589577,-0.4753221758288571,743858.7825,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,lgbm,34,3.0556127052247413,-42.231623687616526,-1.1333744120689433,-3.316119578156758,764890.3358333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,mean12,34,4.943899571372509,-130.12696019442174,2.1827451660878148,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,ridge,34,3.1740047787698766,-47.742497766414346,-0.8754671588070553,-3.05821232489487,762980.9458333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,rw,34,2.1483356696649873,0.0,2.1827451660878148,0.0,740339.7833333333,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.01,6,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.1827451660878148,756499.5141666667,10,0.07207499701564472,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,blend,34,2.7291956314031007,-27.037672461524274,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,ets,34,1.9447522747116386,9.47633080937932,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,lgbm,34,3.0556127052247413,-42.231623687616526,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,mean12,34,4.943899571372509,-130.12696019442174,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,ridge,34,3.1740047787698766,-47.742497766414346,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,rw,34,2.1483356696649873,0.0,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,0,seasonal,34,6.719636894985049,-212.78337877399355,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,blend,34,2.7291956314031007,-27.037672461524274,-0.35512950393699916,-1.7162822106885223,753046.1033333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,ets,34,1.9447522747116386,9.47633080937932,1.361152706751523,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,lgbm,34,3.0556127052247413,-42.231623687616526,-0.6999671119479454,-2.0611198186994684,755599.0733333334,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,mean12,34,4.943899571372509,-130.12696019442174,1.361152706751523,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,ridge,34,3.1740047787698766,-47.742497766414346,-0.6229072250090939,-1.984059931760617,755028.5683333334,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,rw,34,2.1483356696649873,0.0,1.361152706751523,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,1,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.361152706751523,750416.9383333334,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,blend,34,2.7291956314031007,-27.037672461524274,-1.2629565789239872,-3.8698393149974084,768989.7433333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,ets,34,1.9447522747116386,9.47633080937932,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,lgbm,34,3.0556127052247413,-42.231623687616526,-1.4469761373308054,-4.053858873404226,770352.1133333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,mean12,34,4.943899571372509,-130.12696019442174,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,ridge,34,3.1740047787698766,-47.742497766414346,-1.167700317424063,-3.774583053497484,768284.5233333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,rw,34,2.1483356696649873,0.0,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,2,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.606882736073421,759639.5733333334,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,blend,34,2.7291956314031007,-27.037672461524274,-1.2629565789239872,-3.8698393149974084,768989.7433333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,ets,34,1.9447522747116386,9.47633080937932,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,lgbm,34,3.0556127052247413,-42.231623687616526,-1.4469761373308054,-4.053858873404226,770352.1133333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,mean12,34,4.943899571372509,-130.12696019442174,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,ridge,34,3.1740047787698766,-47.742497766414346,-1.167700317424063,-3.774583053497484,768284.5233333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,rw,34,2.1483356696649873,0.0,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,3,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.606882736073421,759639.5733333334,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,blend,34,2.7291956314031007,-27.037672461524274,-1.2629565789239872,-3.8698393149974084,768989.7433333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,ets,34,1.9447522747116386,9.47633080937932,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,lgbm,34,3.0556127052247413,-42.231623687616526,-1.4469761373308054,-4.053858873404226,770352.1133333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,mean12,34,4.943899571372509,-130.12696019442174,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,ridge,34,3.1740047787698766,-47.742497766414346,-1.167700317424063,-3.774583053497484,768284.5233333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,rw,34,2.1483356696649873,0.0,2.606882736073421,0.0,740339.7833333333,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.02,6,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.606882736073421,759639.5733333334,8,0.18531232916527532,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,blend,34,2.7291956314031007,-27.037672461524274,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,ets,34,1.9447522747116386,9.47633080937932,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,lgbm,34,3.0556127052247413,-42.231623687616526,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,mean12,34,4.943899571372509,-130.12696019442174,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,ridge,34,3.1740047787698766,-47.742497766414346,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,rw,34,2.1483356696649873,0.0,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,0,seasonal,34,6.719636894985049,-212.78337877399355,0.0,0.0,740339.7833333333,0,,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,blend,34,2.7291956314031007,-27.037672461524274,-0.5129415013876412,-1.7133848923918644,753024.6533333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,ets,34,1.9447522747116386,9.47633080937932,1.2004433910042234,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,lgbm,34,3.0556127052247413,-42.231623687616526,-1.2167764319567989,-2.4172198229610222,758235.4233333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,mean12,34,4.943899571372509,-130.12696019442174,1.2004433910042234,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,ridge,34,3.1740047787698766,-47.742497766414346,-1.1350977198825496,-2.3355411108867727,757630.7233333334,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,rw,34,2.1483356696649873,0.0,1.2004433910042234,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,1,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-1.2004433910042234,749227.1433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,blend,34,2.7291956314031007,-27.037672461524274,-0.9929265136749071,-3.6823578326771393,767601.7433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,ets,34,1.9447522747116386,9.47633080937932,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,lgbm,34,3.0556127052247413,-42.231623687616526,-2.325203965467482,-5.014635284469715,777465.1233333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,mean12,34,4.943899571372509,-130.12696019442174,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,ridge,34,3.1740047787698766,-47.742497766414346,-1.9182854035017851,-4.607716722504017,774452.5433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,rw,34,2.1483356696649873,0.0,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,2,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.689431319002232,760250.7133333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,blend,34,2.7291956314031007,-27.037672461524274,-0.9929265136749071,-3.6823578326771393,767601.7433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,ets,34,1.9447522747116386,9.47633080937932,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,lgbm,34,3.0556127052247413,-42.231623687616526,-2.325203965467482,-5.014635284469715,777465.1233333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,mean12,34,4.943899571372509,-130.12696019442174,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,ridge,34,3.1740047787698766,-47.742497766414346,-1.9182854035017851,-4.607716722504017,774452.5433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,rw,34,2.1483356696649873,0.0,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,3,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.689431319002232,760250.7133333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,blend,34,2.7291956314031007,-27.037672461524274,-0.9929265136749071,-3.6823578326771393,767601.7433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,ets,34,1.9447522747116386,9.47633080937932,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,lgbm,34,3.0556127052247413,-42.231623687616526,-2.325203965467482,-5.014635284469715,777465.1233333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,mean12,34,4.943899571372509,-130.12696019442174,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,ridge,34,3.1740047787698766,-47.742497766414346,-1.9182854035017851,-4.607716722504017,774452.5433333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,rw,34,2.1483356696649873,0.0,2.689431319002232,0.0,740339.7833333333,7,0.2594372608313854,seasonal
+eu,RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means,0.04,6,seasonal,34,6.719636894985049,-212.78337877399355,0.0,-2.689431319002232,760250.7133333333,7,0.2594372608313854,seasonal
+wb,maize,0.0,0,blend,70,3.639791228434319,5.560723773545322,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,0,ets,70,3.9230846326913835,-1.7897044182589796,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,0,lgbm,70,3.7019144740246204,3.948852657269774,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,0,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,0,ridge,70,3.480596145773509,9.691254191842031,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,0,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,0,seasonal,70,8.292479758473995,-115.15953453453456,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.0,1,blend,70,3.639791228434319,5.560723773545322,0.9069057908901823,0.9069057908901823,1653180.0,5,0.5765999761251578,rw
+wb,maize,0.0,1,ets,70,3.9230846326913835,-1.7897044182589796,0.3080962171299099,0.3080962171299099,1663170.0,5,0.5765999761251578,rw
+wb,maize,0.0,1,lgbm,70,3.7019144740246204,3.948852657269774,0.583824349191697,0.583824349191697,1658570.0,5,0.5765999761251578,rw
+wb,maize,0.0,1,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,5,0.5765999761251578,rw
+wb,maize,0.0,1,ridge,70,3.480596145773509,9.691254191842031,1.2263907786922095,1.2263907786922095,1647850.0,5,0.5765999761251578,rw
+wb,maize,0.0,1,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,5,0.5765999761251578,rw
+wb,maize,0.0,1,seasonal,70,8.292479758473995,-115.15953453453456,0.5934148929155852,0.5934148929155852,1658410.0,5,0.5765999761251578,rw
+wb,maize,0.0,2,blend,70,3.639791228434319,5.560723773545322,1.708915009800337,1.708915009800337,1639800.0,4,0.7207499701564473,rw
+wb,maize,0.0,2,ets,70,3.9230846326913835,-1.7897044182589796,0.8127985805995289,0.8127985805995289,1654750.0,4,0.7207499701564473,rw
+wb,maize,0.0,2,lgbm,70,3.7019144740246204,3.948852657269774,1.598623756975622,1.598623756975622,1641640.0,4,0.7207499701564473,rw
+wb,maize,0.0,2,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.0,2,ridge,70,3.480596145773509,9.691254191842031,2.6895481055679102,2.6895481055679102,1623440.0,4,0.7207499701564473,rw
+wb,maize,0.0,2,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.0,2,seasonal,70,8.292479758473995,-115.15953453453456,1.0771379419891987,1.0771379419891987,1650340.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,blend,70,3.639791228434319,5.560723773545322,1.708915009800337,1.708915009800337,1639800.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,ets,70,3.9230846326913835,-1.7897044182589796,0.8127985805995289,0.8127985805995289,1654750.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,lgbm,70,3.7019144740246204,3.948852657269774,1.598623756975622,1.598623756975622,1641640.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,ridge,70,3.480596145773509,9.691254191842031,2.6895481055679102,2.6895481055679102,1623440.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.0,3,seasonal,70,8.292479758473995,-115.15953453453456,1.0771379419891987,1.0771379419891987,1650340.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,blend,70,3.639791228434319,5.560723773545322,1.708915009800337,1.708915009800337,1639800.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,ets,70,3.9230846326913835,-1.7897044182589796,0.8127985805995289,0.8127985805995289,1654750.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,lgbm,70,3.7019144740246204,3.948852657269774,1.598623756975622,1.598623756975622,1641640.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,ridge,70,3.480596145773509,9.691254191842031,2.6895481055679102,2.6895481055679102,1623440.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.0,6,seasonal,70,8.292479758473995,-115.15953453453456,1.0771379419891987,1.0771379419891987,1650340.0,4,0.7207499701564473,rw
+wb,maize,0.005,0,blend,70,3.639791228434319,5.560723773545322,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,0,ets,70,3.9230846326913835,-1.7897044182589796,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,0,lgbm,70,3.7019144740246204,3.948852657269774,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,0,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,0,ridge,70,3.480596145773509,9.691254191842031,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,0,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,0,seasonal,70,8.292479758473995,-115.15953453453456,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.005,1,blend,70,3.639791228434319,5.560723773545322,0.7315397018539775,0.7315397018539775,1656105.65,4,0.7207499701564473,rw
+wb,maize,0.005,1,ets,70,3.9230846326913835,-1.7897044182589796,0.29590423842092256,0.29590423842092256,1663373.4,4,0.7207499701564473,rw
+wb,maize,0.005,1,lgbm,70,3.7019144740246204,3.948852657269774,0.7106263224460654,0.7106263224460654,1656454.55,4,0.7207499701564473,rw
+wb,maize,0.005,1,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.005,1,ridge,70,3.480596145773509,9.691254191842031,0.892846653199942,0.892846653199942,1653414.55,4,0.7207499701564473,rw
+wb,maize,0.005,1,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.005,1,seasonal,70,8.292479758473995,-115.15953453453456,0.46993064838069104,0.46993064838069104,1660470.1,4,0.7207499701564473,rw
+wb,maize,0.005,2,blend,70,3.639791228434319,5.560723773545322,1.2876848427450507,1.2876848427450507,1646827.425,5,0.6847124716486249,rw
+wb,maize,0.005,2,ets,70,3.9230846326913835,-1.7897044182589796,0.6705633245619791,0.6705633245619791,1657122.925,5,0.6847124716486249,rw
+wb,maize,0.005,2,lgbm,70,3.7019144740246204,3.948852657269774,1.4753657893317218,1.4753657893317218,1643696.325,5,0.6847124716486249,rw
+wb,maize,0.005,2,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,5,0.6847124716486249,rw
+wb,maize,0.005,2,ridge,70,3.480596145773509,9.691254191842031,1.978103589860392,1.978103589860392,1635309.1,5,0.6847124716486249,rw
+wb,maize,0.005,2,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,5,0.6847124716486249,rw
+wb,maize,0.005,2,seasonal,70,8.292479758473995,-115.15953453453456,0.9365975148503631,0.9365975148503631,1652684.65,5,0.6847124716486249,rw
+wb,maize,0.005,3,blend,70,3.639791228434319,5.560723773545322,1.2876848427450507,1.2876848427450507,1646827.425,5,0.6847124716486249,rw
+wb,maize,0.005,3,ets,70,3.9230846326913835,-1.7897044182589796,0.6705633245619791,0.6705633245619791,1657122.925,5,0.6847124716486249,rw
+wb,maize,0.005,3,lgbm,70,3.7019144740246204,3.948852657269774,1.4753657893317218,1.4753657893317218,1643696.325,5,0.6847124716486249,rw
+wb,maize,0.005,3,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,5,0.6847124716486249,rw
+wb,maize,0.005,3,ridge,70,3.480596145773509,9.691254191842031,1.978103589860392,1.978103589860392,1635309.1,5,0.6847124716486249,rw
+wb,maize,0.005,3,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,5,0.6847124716486249,rw
+wb,maize,0.005,3,seasonal,70,8.292479758473995,-115.15953453453456,0.9365975148503631,0.9365975148503631,1652684.65,5,0.6847124716486249,rw
+wb,maize,0.005,6,blend,70,3.639791228434319,5.560723773545322,1.2876848427450507,1.2876848427450507,1646827.425,5,0.6847124716486249,rw
+wb,maize,0.005,6,ets,70,3.9230846326913835,-1.7897044182589796,0.6705633245619791,0.6705633245619791,1657122.925,5,0.6847124716486249,rw
+wb,maize,0.005,6,lgbm,70,3.7019144740246204,3.948852657269774,1.4753657893317218,1.4753657893317218,1643696.325,5,0.6847124716486249,rw
+wb,maize,0.005,6,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,5,0.6847124716486249,rw
+wb,maize,0.005,6,ridge,70,3.480596145773509,9.691254191842031,1.978103589860392,1.978103589860392,1635309.1,5,0.6847124716486249,rw
+wb,maize,0.005,6,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,5,0.6847124716486249,rw
+wb,maize,0.005,6,seasonal,70,8.292479758473995,-115.15953453453456,0.9365975148503631,0.9365975148503631,1652684.65,5,0.6847124716486249,rw
+wb,maize,0.01,0,blend,70,3.639791228434319,5.560723773545322,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,0,ets,70,3.9230846326913835,-1.7897044182589796,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,0,lgbm,70,3.7019144740246204,3.948852657269774,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,0,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,0,ridge,70,3.480596145773509,9.691254191842031,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,0,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,0,seasonal,70,8.292479758473995,-115.15953453453456,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.01,1,blend,70,3.639791228434319,5.560723773545322,0.580950183119447,0.580950183119447,1658617.95,4,0.7207499701564473,rw
+wb,maize,0.01,1,ets,70,3.9230846326913835,-1.7897044182589796,0.13852341591191086,0.13852341591191086,1665999.0,4,0.7207499701564473,rw
+wb,maize,0.01,1,lgbm,70,3.7019144740246204,3.948852657269774,0.5022927393589949,0.5022927393589949,1659930.2,4,0.7207499701564473,rw
+wb,maize,0.01,1,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,1,ridge,70,3.480596145773509,9.691254191842031,0.8657353849104726,0.8657353849104726,1653866.85,4,0.7207499701564473,rw
+wb,maize,0.01,1,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,1,seasonal,70,8.292479758473995,-115.15953453453456,0.31847498366609966,0.31847498366609966,1662996.85,4,0.7207499701564473,rw
+wb,maize,0.01,2,blend,70,3.639791228434319,5.560723773545322,1.2494140777193743,1.2494140777193743,1647465.9,4,0.7207499701564473,rw
+wb,maize,0.01,2,ets,70,3.9230846326913835,-1.7897044182589796,0.24873974261378282,0.24873974261378282,1664160.25,4,0.7207499701564473,rw
+wb,maize,0.01,2,lgbm,70,3.7019144740246204,3.948852657269774,1.1002901139476475,1.1002901139476475,1649953.75,4,0.7207499701564473,rw
+wb,maize,0.01,2,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,2,ridge,70,3.480596145773509,9.691254191842031,1.4683961613848688,1.4683961613848688,1643812.6,4,0.7207499701564473,rw
+wb,maize,0.01,2,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,2,seasonal,70,8.292479758473995,-115.15953453453456,0.5764096600751687,0.5764096600751687,1658693.7,4,0.7207499701564473,rw
+wb,maize,0.01,3,blend,70,3.639791228434319,5.560723773545322,1.2494140777193743,1.2494140777193743,1647465.9,4,0.7207499701564473,rw
+wb,maize,0.01,3,ets,70,3.9230846326913835,-1.7897044182589796,0.24873974261378282,0.24873974261378282,1664160.25,4,0.7207499701564473,rw
+wb,maize,0.01,3,lgbm,70,3.7019144740246204,3.948852657269774,1.1002901139476475,1.1002901139476475,1649953.75,4,0.7207499701564473,rw
+wb,maize,0.01,3,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,3,ridge,70,3.480596145773509,9.691254191842031,1.4683961613848688,1.4683961613848688,1643812.6,4,0.7207499701564473,rw
+wb,maize,0.01,3,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,3,seasonal,70,8.292479758473995,-115.15953453453456,0.5764096600751687,0.5764096600751687,1658693.7,4,0.7207499701564473,rw
+wb,maize,0.01,6,blend,70,3.639791228434319,5.560723773545322,1.2494140777193743,1.2494140777193743,1647465.9,4,0.7207499701564473,rw
+wb,maize,0.01,6,ets,70,3.9230846326913835,-1.7897044182589796,0.24873974261378282,0.24873974261378282,1664160.25,4,0.7207499701564473,rw
+wb,maize,0.01,6,lgbm,70,3.7019144740246204,3.948852657269774,1.1002901139476475,1.1002901139476475,1649953.75,4,0.7207499701564473,rw
+wb,maize,0.01,6,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,6,ridge,70,3.480596145773509,9.691254191842031,1.4683961613848688,1.4683961613848688,1643812.6,4,0.7207499701564473,rw
+wb,maize,0.01,6,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,4,0.7207499701564473,rw
+wb,maize,0.01,6,seasonal,70,8.292479758473995,-115.15953453453456,0.5764096600751687,0.5764096600751687,1658693.7,4,0.7207499701564473,rw
+wb,maize,0.02,0,blend,70,3.639791228434319,5.560723773545322,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,0,ets,70,3.9230846326913835,-1.7897044182589796,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,0,lgbm,70,3.7019144740246204,3.948852657269774,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,0,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,0,ridge,70,3.480596145773509,9.691254191842031,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,0,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,0,seasonal,70,8.292479758473995,-115.15953453453456,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.02,1,blend,70,3.639791228434319,5.560723773545322,0.3075507549556082,0.3075507549556082,1663179.1,5,0.5765999761251578,rw
+wb,maize,0.02,1,ets,70,3.9230846326913835,-1.7897044182589796,-0.2555580197924846,-0.2555580197924846,1672573.5,5,0.5765999761251578,rw
+wb,maize,0.02,1,lgbm,70,3.7019144740246204,3.948852657269774,0.17787461562898982,0.17787461562898982,1665342.5,5,0.5765999761251578,rw
+wb,maize,0.02,1,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,5,0.5765999761251578,rw
+wb,maize,0.02,1,ridge,70,3.480596145773509,9.691254191842031,0.4522720597490902,0.4522720597490902,1660764.7,5,0.5765999761251578,rw
+wb,maize,0.02,1,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,5,0.5765999761251578,rw
+wb,maize,0.02,1,seasonal,70,8.292479758473995,-115.15953453453456,0.1782702255576058,0.1782702255576058,1665335.9,5,0.5765999761251578,rw
+wb,maize,0.02,2,blend,70,3.639791228434319,5.560723773545322,0.7747421042851804,0.7747421042851804,1655384.9,6,0.5405624776173354,rw
+wb,maize,0.02,2,ets,70,3.9230846326913835,-1.7897044182589796,-0.5177095383951424,-0.5177095383951424,1676947.0,6,0.5405624776173354,rw
+wb,maize,0.02,2,lgbm,70,3.7019144740246204,3.948852657269774,0.1548093579730358,0.1548093579730358,1665727.3,6,0.5405624776173354,rw
+wb,maize,0.02,2,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,6,0.5405624776173354,rw
+wb,maize,0.02,2,ridge,70,3.480596145773509,9.691254191842031,0.5111999568425477,0.5111999568425477,1659781.6,6,0.5405624776173354,rw
+wb,maize,0.02,2,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,6,0.5405624776173354,rw
+wb,maize,0.02,2,seasonal,70,8.292479758473995,-115.15953453453456,0.281080854277685,0.281080854277685,1663620.7,6,0.5405624776173354,rw
+wb,maize,0.02,3,blend,70,3.639791228434319,5.560723773545322,0.7747421042851804,0.7747421042851804,1655384.9,6,0.5405624776173354,rw
+wb,maize,0.02,3,ets,70,3.9230846326913835,-1.7897044182589796,-0.5177095383951424,-0.5177095383951424,1676947.0,6,0.5405624776173354,rw
+wb,maize,0.02,3,lgbm,70,3.7019144740246204,3.948852657269774,0.1548093579730358,0.1548093579730358,1665727.3,6,0.5405624776173354,rw
+wb,maize,0.02,3,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,6,0.5405624776173354,rw
+wb,maize,0.02,3,ridge,70,3.480596145773509,9.691254191842031,0.5111999568425477,0.5111999568425477,1659781.6,6,0.5405624776173354,rw
+wb,maize,0.02,3,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,6,0.5405624776173354,rw
+wb,maize,0.02,3,seasonal,70,8.292479758473995,-115.15953453453456,0.281080854277685,0.281080854277685,1663620.7,6,0.5405624776173354,rw
+wb,maize,0.02,6,blend,70,3.639791228434319,5.560723773545322,0.7747421042851804,0.7747421042851804,1655384.9,6,0.5405624776173354,rw
+wb,maize,0.02,6,ets,70,3.9230846326913835,-1.7897044182589796,-0.5177095383951424,-0.5177095383951424,1676947.0,6,0.5405624776173354,rw
+wb,maize,0.02,6,lgbm,70,3.7019144740246204,3.948852657269774,0.1548093579730358,0.1548093579730358,1665727.3,6,0.5405624776173354,rw
+wb,maize,0.02,6,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,6,0.5405624776173354,rw
+wb,maize,0.02,6,ridge,70,3.480596145773509,9.691254191842031,0.5111999568425477,0.5111999568425477,1659781.6,6,0.5405624776173354,rw
+wb,maize,0.02,6,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,6,0.5405624776173354,rw
+wb,maize,0.02,6,seasonal,70,8.292479758473995,-115.15953453453456,0.281080854277685,0.281080854277685,1663620.7,6,0.5405624776173354,rw
+wb,maize,0.04,0,blend,70,3.639791228434319,5.560723773545322,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,0,ets,70,3.9230846326913835,-1.7897044182589796,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,0,lgbm,70,3.7019144740246204,3.948852657269774,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,0,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,0,ridge,70,3.480596145773509,9.691254191842031,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,0,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,0,seasonal,70,8.292479758473995,-115.15953453453456,0.0,0.0,1668310.0,0,,rw
+wb,maize,0.04,1,blend,70,3.639791228434319,5.560723773545322,-0.09298032140309376,-0.09298032140309376,1669861.2,6,0.5045249791095131,rw
+wb,maize,0.04,1,ets,70,3.9230846326913835,-1.7897044182589796,-0.03830223399727868,-0.03830223399727868,1668949.0,6,0.5045249791095131,rw
+wb,maize,0.04,1,lgbm,70,3.7019144740246204,3.948852657269774,0.12185984619165503,0.12185984619165503,1666277.0,6,0.5045249791095131,rw
+wb,maize,0.04,1,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,6,0.5045249791095131,rw
+wb,maize,0.04,1,ridge,70,3.480596145773509,9.691254191842031,0.028627773015811996,0.028627773015811996,1667832.4,6,0.5045249791095131,rw
+wb,maize,0.04,1,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,6,0.5045249791095131,rw
+wb,maize,0.04,1,seasonal,70,8.292479758473995,-115.15953453453456,-0.28235759541091643,-0.28235759541091643,1673020.5999999999,6,0.5045249791095131,rw
+wb,maize,0.04,2,blend,70,3.639791228434319,5.560723773545322,-0.17183856717277043,-0.17183856717277043,1671176.8,8,0.25226248955475655,rw
+wb,maize,0.04,2,ets,70,3.9230846326913835,-1.7897044182589796,-0.6513058124689084,-0.6513058124689084,1679175.8,8,0.25226248955475655,rw
+wb,maize,0.04,2,lgbm,70,3.7019144740246204,3.948852657269774,0.08687833795878103,0.08687833795878103,1666860.5999999999,8,0.25226248955475655,rw
+wb,maize,0.04,2,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,8,0.25226248955475655,rw
+wb,maize,0.04,2,ridge,70,3.480596145773509,9.691254191842031,-0.07661645617420944,-0.07661645617420944,1669588.2,8,0.25226248955475655,rw
+wb,maize,0.04,2,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,8,0.25226248955475655,rw
+wb,maize,0.04,2,seasonal,70,8.292479758473995,-115.15953453453456,-0.6337790938134943,-0.6337790938134943,1678883.4,8,0.25226248955475655,rw
+wb,maize,0.04,3,blend,70,3.639791228434319,5.560723773545322,-0.17183856717277043,-0.17183856717277043,1671176.8,8,0.25226248955475655,rw
+wb,maize,0.04,3,ets,70,3.9230846326913835,-1.7897044182589796,-0.6513058124689084,-0.6513058124689084,1679175.8,8,0.25226248955475655,rw
+wb,maize,0.04,3,lgbm,70,3.7019144740246204,3.948852657269774,0.08687833795878103,0.08687833795878103,1666860.5999999999,8,0.25226248955475655,rw
+wb,maize,0.04,3,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,8,0.25226248955475655,rw
+wb,maize,0.04,3,ridge,70,3.480596145773509,9.691254191842031,-0.07661645617420944,-0.07661645617420944,1669588.2,8,0.25226248955475655,rw
+wb,maize,0.04,3,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,8,0.25226248955475655,rw
+wb,maize,0.04,3,seasonal,70,8.292479758473995,-115.15953453453456,-0.6337790938134943,-0.6337790938134943,1678883.4,8,0.25226248955475655,rw
+wb,maize,0.04,6,blend,70,3.639791228434319,5.560723773545322,-0.17183856717277043,-0.17183856717277043,1671176.8,8,0.25226248955475655,rw
+wb,maize,0.04,6,ets,70,3.9230846326913835,-1.7897044182589796,-0.6513058124689084,-0.6513058124689084,1679175.8,8,0.25226248955475655,rw
+wb,maize,0.04,6,lgbm,70,3.7019144740246204,3.948852657269774,0.08687833795878103,0.08687833795878103,1666860.5999999999,8,0.25226248955475655,rw
+wb,maize,0.04,6,mean12,70,5.906038770382051,-53.24011511511512,0.0,0.0,1668310.0,8,0.25226248955475655,rw
+wb,maize,0.04,6,ridge,70,3.480596145773509,9.691254191842031,-0.07661645617420944,-0.07661645617420944,1669588.2,8,0.25226248955475655,rw
+wb,maize,0.04,6,rw,70,3.8541075004710033,0.0,0.0,0.0,1668310.0,8,0.25226248955475655,rw
+wb,maize,0.04,6,seasonal,70,8.292479758473995,-115.15953453453456,-0.6337790938134943,-0.6337790938134943,1678883.4,8,0.25226248955475655,rw
+wb,srw,0.0,0,blend,70,3.0592314838164336,10.076803778553439,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,0,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,0,lgbm,70,3.034001684117727,10.818409714860131,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,0,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,0,ridge,70,2.9687846141058407,12.73540338293999,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,0,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,0,seasonal,70,6.265357401946468,-84.16421445489125,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.0,1,blend,70,3.0592314838164336,10.076803778553439,0.6099921041631187,0.6099921041631187,1925910.0,4,0.7207499701564473,rw
+wb,srw,0.0,1,ets,70,3.4722275363354385,-2.0628218973105032,0.14037043344532005,0.14037043344532005,1935010.0,4,0.7207499701564473,rw
+wb,srw,0.0,1,lgbm,70,3.034001684117727,10.818409714860131,0.13727402682520268,0.13727402682520268,1935070.0,4,0.7207499701564473,rw
+wb,srw,0.0,1,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.7207499701564473,rw
+wb,srw,0.0,1,ridge,70,2.9687846141058407,12.73540338293999,0.5191641766396763,0.5191641766396763,1927670.0,4,0.7207499701564473,rw
+wb,srw,0.0,1,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.7207499701564473,rw
+wb,srw,0.0,1,seasonal,70,6.265357401946468,-84.16421445489125,-0.22242520887842993,-0.22242520887842993,1942040.0,4,0.7207499701564473,rw
+wb,srw,0.0,2,blend,70,3.0592314838164336,10.076803778553439,1.339711930970775,1.339711930970775,1911770.0,6,0.6126374746329801,rw
+wb,srw,0.0,2,ets,70,3.4722275363354385,-2.0628218973105032,0.14037043344532005,0.14037043344532005,1935010.0,6,0.6126374746329801,rw
+wb,srw,0.0,2,lgbm,70,3.034001684117727,10.818409714860131,0.5454836329106738,0.5454836329106738,1927160.0,6,0.6126374746329801,rw
+wb,srw,0.0,2,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,6,0.6126374746329801,rw
+wb,srw,0.0,2,ridge,70,2.9687846141058407,12.73540338293999,0.8236441609512161,0.8236441609512161,1921770.0,6,0.6126374746329801,rw
+wb,srw,0.0,2,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,6,0.6126374746329801,rw
+wb,srw,0.0,2,seasonal,70,6.265357401946468,-84.16421445489125,0.271451647030288,0.271451647030288,1932470.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,blend,70,3.0592314838164336,10.076803778553439,1.339711930970775,1.339711930970775,1911770.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,ets,70,3.4722275363354385,-2.0628218973105032,0.14037043344532005,0.14037043344532005,1935010.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,lgbm,70,3.034001684117727,10.818409714860131,0.5454836329106738,0.5454836329106738,1927160.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,ridge,70,2.9687846141058407,12.73540338293999,0.8236441609512161,0.8236441609512161,1921770.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,6,0.6126374746329801,rw
+wb,srw,0.0,3,seasonal,70,6.265357401946468,-84.16421445489125,0.271451647030288,0.271451647030288,1932470.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,blend,70,3.0592314838164336,10.076803778553439,1.339711930970775,1.339711930970775,1911770.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,ets,70,3.4722275363354385,-2.0628218973105032,0.14037043344532005,0.14037043344532005,1935010.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,lgbm,70,3.034001684117727,10.818409714860131,0.5454836329106738,0.5454836329106738,1927160.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,ridge,70,2.9687846141058407,12.73540338293999,0.8236441609512161,0.8236441609512161,1921770.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,6,0.6126374746329801,rw
+wb,srw,0.0,6,seasonal,70,6.265357401946468,-84.16421445489125,0.271451647030288,0.271451647030288,1932470.0,6,0.6126374746329801,rw
+wb,srw,0.005,0,blend,70,3.0592314838164336,10.076803778553439,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,0,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,0,lgbm,70,3.034001684117727,10.818409714860131,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,0,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,0,ridge,70,2.9687846141058407,12.73540338293999,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,0,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,0,seasonal,70,6.265357401946468,-84.16421445489125,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.005,1,blend,70,3.0592314838164336,10.076803778553439,0.43577278568220856,0.43577278568220856,1929285.9000000001,5,0.5765999761251578,rw
+wb,srw,0.005,1,ets,70,3.4722275363354385,-2.0628218973105032,-0.16799296083561693,-0.16799296083561693,1940985.25,5,0.5765999761251578,rw
+wb,srw,0.005,1,lgbm,70,3.034001684117727,10.818409714860131,-0.21095044201205224,-0.21095044201205224,1941817.6500000001,5,0.5765999761251578,rw
+wb,srw,0.005,1,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,5,0.5765999761251578,rw
+wb,srw,0.005,1,ridge,70,2.9687846141058407,12.73540338293999,1.0427175096633714,1.0427175096633714,1917524.95,5,0.5765999761251578,rw
+wb,srw,0.005,1,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,5,0.5765999761251578,rw
+wb,srw,0.005,1,seasonal,70,6.265357401946468,-84.16421445489125,-0.40551573232597143,-0.40551573232597143,1945587.8,5,0.5765999761251578,rw
+wb,srw,0.005,2,blend,70,3.0592314838164336,10.076803778553439,1.5451533495378564,1.5451533495378564,1907789.1,3,0.8288624656799143,rw
+wb,srw,0.005,2,ets,70,3.4722275363354385,-2.0628218973105032,-0.44623605971936714,-0.44623605971936714,1946376.85,3,0.8288624656799143,rw
+wb,srw,0.005,2,lgbm,70,3.034001684117727,10.818409714860131,0.014831787710357319,0.014831787710357319,1937442.6,3,0.8288624656799143,rw
+wb,srw,0.005,2,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,3,0.8288624656799143,rw
+wb,srw,0.005,2,ridge,70,2.9687846141058407,12.73540338293999,2.092610941668855,2.092610941668855,1897180.85,3,0.8288624656799143,rw
+wb,srw,0.005,2,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,3,0.8288624656799143,rw
+wb,srw,0.005,2,seasonal,70,6.265357401946468,-84.16421445489125,-0.10392056684883619,-0.10392056684883619,1939743.7,3,0.8288624656799143,rw
+wb,srw,0.005,3,blend,70,3.0592314838164336,10.076803778553439,1.5451533495378564,1.5451533495378564,1907789.1,3,0.8288624656799143,rw
+wb,srw,0.005,3,ets,70,3.4722275363354385,-2.0628218973105032,-0.44623605971936714,-0.44623605971936714,1946376.85,3,0.8288624656799143,rw
+wb,srw,0.005,3,lgbm,70,3.034001684117727,10.818409714860131,0.014831787710357319,0.014831787710357319,1937442.6,3,0.8288624656799143,rw
+wb,srw,0.005,3,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,3,0.8288624656799143,rw
+wb,srw,0.005,3,ridge,70,2.9687846141058407,12.73540338293999,2.092610941668855,2.092610941668855,1897180.85,3,0.8288624656799143,rw
+wb,srw,0.005,3,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,3,0.8288624656799143,rw
+wb,srw,0.005,3,seasonal,70,6.265357401946468,-84.16421445489125,-0.10392056684883619,-0.10392056684883619,1939743.7,3,0.8288624656799143,rw
+wb,srw,0.005,6,blend,70,3.0592314838164336,10.076803778553439,1.5451533495378564,1.5451533495378564,1907789.1,3,0.8288624656799143,rw
+wb,srw,0.005,6,ets,70,3.4722275363354385,-2.0628218973105032,-0.44623605971936714,-0.44623605971936714,1946376.85,3,0.8288624656799143,rw
+wb,srw,0.005,6,lgbm,70,3.034001684117727,10.818409714860131,0.014831787710357319,0.014831787710357319,1937442.6,3,0.8288624656799143,rw
+wb,srw,0.005,6,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,3,0.8288624656799143,rw
+wb,srw,0.005,6,ridge,70,2.9687846141058407,12.73540338293999,2.092610941668855,2.092610941668855,1897180.85,3,0.8288624656799143,rw
+wb,srw,0.005,6,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,3,0.8288624656799143,rw
+wb,srw,0.005,6,seasonal,70,6.265357401946468,-84.16421445489125,-0.10392056684883619,-0.10392056684883619,1939743.7,3,0.8288624656799143,rw
+wb,srw,0.01,0,blend,70,3.0592314838164336,10.076803778553439,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,0,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,0,lgbm,70,3.034001684117727,10.818409714860131,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,0,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,0,ridge,70,2.9687846141058407,12.73540338293999,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,0,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,0,seasonal,70,6.265357401946468,-84.16421445489125,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.01,1,blend,70,3.0592314838164336,10.076803778553439,0.7939393001088975,0.7939393001088975,1922345.5999999999,5,0.6126374746329801,rw
+wb,srw,0.01,1,ets,70,3.4722275363354385,-2.0628218973105032,-0.6136458639748595,-0.6136458639748595,1949620.8,5,0.6126374746329801,rw
+wb,srw,0.01,1,lgbm,70,3.034001684117727,10.818409714860131,-0.20318620241209837,-0.20318620241209837,1941667.2,5,0.6126374746329801,rw
+wb,srw,0.01,1,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,5,0.6126374746329801,rw
+wb,srw,0.01,1,ridge,70,2.9687846141058407,12.73540338293999,0.9176149411940848,0.9176149411940848,1919949.0999999999,5,0.6126374746329801,rw
+wb,srw,0.01,1,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,5,0.6126374746329801,rw
+wb,srw,0.01,1,seasonal,70,6.265357401946468,-84.16421445489125,-0.4976389899521557,-0.4976389899521557,1947372.9,5,0.6126374746329801,rw
+wb,srw,0.01,2,blend,70,3.0592314838164336,10.076803778553439,1.1878280255763138,1.1878280255763138,1914713.1,2,0.900937462695559,rw
+wb,srw,0.01,2,ets,70,3.4722275363354385,-2.0628218973105032,-0.2898752664199863,-0.2898752664199863,1943347.0,2,0.900937462695559,rw
+wb,srw,0.01,2,lgbm,70,3.034001684117727,10.818409714860131,0.7573036491152018,0.7573036491152018,1923055.5,2,0.900937462695559,rw
+wb,srw,0.01,2,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,2,0.900937462695559,rw
+wb,srw,0.01,2,ridge,70,2.9687846141058407,12.73540338293999,1.8272101892420585,1.8272101892420585,1902323.5999999999,2,0.900937462695559,rw
+wb,srw,0.01,2,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,2,0.900937462695559,rw
+wb,srw,0.01,2,seasonal,70,6.265357401946468,-84.16421445489125,-0.3023795884875626,-0.3023795884875626,1943589.3,2,0.900937462695559,rw
+wb,srw,0.01,3,blend,70,3.0592314838164336,10.076803778553439,1.1878280255763138,1.1878280255763138,1914713.1,2,0.900937462695559,rw
+wb,srw,0.01,3,ets,70,3.4722275363354385,-2.0628218973105032,-0.2898752664199863,-0.2898752664199863,1943347.0,2,0.900937462695559,rw
+wb,srw,0.01,3,lgbm,70,3.034001684117727,10.818409714860131,0.7573036491152018,0.7573036491152018,1923055.5,2,0.900937462695559,rw
+wb,srw,0.01,3,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,2,0.900937462695559,rw
+wb,srw,0.01,3,ridge,70,2.9687846141058407,12.73540338293999,1.8272101892420585,1.8272101892420585,1902323.5999999999,2,0.900937462695559,rw
+wb,srw,0.01,3,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,2,0.900937462695559,rw
+wb,srw,0.01,3,seasonal,70,6.265357401946468,-84.16421445489125,-0.3023795884875626,-0.3023795884875626,1943589.3,2,0.900937462695559,rw
+wb,srw,0.01,6,blend,70,3.0592314838164336,10.076803778553439,1.1878280255763138,1.1878280255763138,1914713.1,2,0.900937462695559,rw
+wb,srw,0.01,6,ets,70,3.4722275363354385,-2.0628218973105032,-0.2898752664199863,-0.2898752664199863,1943347.0,2,0.900937462695559,rw
+wb,srw,0.01,6,lgbm,70,3.034001684117727,10.818409714860131,0.7573036491152018,0.7573036491152018,1923055.5,2,0.900937462695559,rw
+wb,srw,0.01,6,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,2,0.900937462695559,rw
+wb,srw,0.01,6,ridge,70,2.9687846141058407,12.73540338293999,1.8272101892420585,1.8272101892420585,1902323.5999999999,2,0.900937462695559,rw
+wb,srw,0.01,6,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,2,0.900937462695559,rw
+wb,srw,0.01,6,seasonal,70,6.265357401946468,-84.16421445489125,-0.3023795884875626,-0.3023795884875626,1943589.3,2,0.900937462695559,rw
+wb,srw,0.02,0,blend,70,3.0592314838164336,10.076803778553439,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,0,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,0,lgbm,70,3.034001684117727,10.818409714860131,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,0,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,0,ridge,70,2.9687846141058407,12.73540338293999,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,0,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,0,seasonal,70,6.265357401946468,-84.16421445489125,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.02,1,blend,70,3.0592314838164336,10.076803778553439,0.8441939795533926,0.8441939795533926,1921371.8,5,0.6126374746329801,rw
+wb,srw,0.02,1,ets,70,3.4722275363354385,-2.0628218973105032,-0.31766035515783453,-0.31766035515783453,1943885.4,5,0.6126374746329801,rw
+wb,srw,0.02,1,lgbm,70,3.034001684117727,10.818409714860131,-0.30116682922801663,-0.30116682922801663,1943565.8,5,0.6126374746329801,rw
+wb,srw,0.02,1,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,5,0.6126374746329801,rw
+wb,srw,0.02,1,ridge,70,2.9687846141058407,12.73540338293999,0.8058398228855413,0.8058398228855413,1922115.0,5,0.6126374746329801,rw
+wb,srw,0.02,1,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,5,0.6126374746329801,rw
+wb,srw,0.02,1,seasonal,70,6.265357401946468,-84.16421445489125,-0.991108152322563,-0.991108152322563,1956935.0,5,0.6126374746329801,rw
+wb,srw,0.02,2,blend,70,3.0592314838164336,10.076803778553439,1.383195801272628,1.383195801272628,1910927.4,4,0.7567874686642696,rw
+wb,srw,0.02,2,ets,70,3.4722275363354385,-2.0628218973105032,-0.9772362506644349,-0.9772362506644349,1956666.2,4,0.7567874686642696,rw
+wb,srw,0.02,2,lgbm,70,3.034001684117727,10.818409714860131,0.04375222554226061,0.04375222554226061,1936882.2,4,0.7567874686642696,rw
+wb,srw,0.02,2,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.7567874686642696,rw
+wb,srw,0.02,2,ridge,70,2.9687846141058407,12.73540338293999,1.3325282676121053,1.3325282676121053,1911909.2,4,0.7567874686642696,rw
+wb,srw,0.02,2,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.7567874686642696,rw
+wb,srw,0.02,2,seasonal,70,6.265357401946468,-84.16421445489125,-0.9542918776093604,-0.9542918776093604,1956221.5999999999,4,0.7567874686642696,rw
+wb,srw,0.02,3,blend,70,3.0592314838164336,10.076803778553439,1.383195801272628,1.383195801272628,1910927.4,4,0.7567874686642696,rw
+wb,srw,0.02,3,ets,70,3.4722275363354385,-2.0628218973105032,-0.9772362506644349,-0.9772362506644349,1956666.2,4,0.7567874686642696,rw
+wb,srw,0.02,3,lgbm,70,3.034001684117727,10.818409714860131,0.04375222554226061,0.04375222554226061,1936882.2,4,0.7567874686642696,rw
+wb,srw,0.02,3,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.7567874686642696,rw
+wb,srw,0.02,3,ridge,70,2.9687846141058407,12.73540338293999,1.3325282676121053,1.3325282676121053,1911909.2,4,0.7567874686642696,rw
+wb,srw,0.02,3,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.7567874686642696,rw
+wb,srw,0.02,3,seasonal,70,6.265357401946468,-84.16421445489125,-0.9542918776093604,-0.9542918776093604,1956221.5999999999,4,0.7567874686642696,rw
+wb,srw,0.02,6,blend,70,3.0592314838164336,10.076803778553439,1.383195801272628,1.383195801272628,1910927.4,4,0.7567874686642696,rw
+wb,srw,0.02,6,ets,70,3.4722275363354385,-2.0628218973105032,-0.9772362506644349,-0.9772362506644349,1956666.2,4,0.7567874686642696,rw
+wb,srw,0.02,6,lgbm,70,3.034001684117727,10.818409714860131,0.04375222554226061,0.04375222554226061,1936882.2,4,0.7567874686642696,rw
+wb,srw,0.02,6,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.7567874686642696,rw
+wb,srw,0.02,6,ridge,70,2.9687846141058407,12.73540338293999,1.3325282676121053,1.3325282676121053,1911909.2,4,0.7567874686642696,rw
+wb,srw,0.02,6,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.7567874686642696,rw
+wb,srw,0.02,6,seasonal,70,6.265357401946468,-84.16421445489125,-0.9542918776093604,-0.9542918776093604,1956221.5999999999,4,0.7567874686642696,rw
+wb,srw,0.04,0,blend,70,3.0592314838164336,10.076803778553439,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,0,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,0,lgbm,70,3.034001684117727,10.818409714860131,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,0,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,0,ridge,70,2.9687846141058407,12.73540338293999,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,0,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,0,seasonal,70,6.265357401946468,-84.16421445489125,0.0,0.0,1937730.0,0,,rw
+wb,srw,0.04,1,blend,70,3.0592314838164336,10.076803778553439,0.3528252130069745,0.3528252130069745,1930893.2,3,0.8153742483272114,rw
+wb,srw,0.04,1,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,3,0.8153742483272114,rw
+wb,srw,0.04,1,lgbm,70,3.034001684117727,10.818409714860131,0.34570347778070454,0.34570347778070454,1931031.2,3,0.8153742483272114,rw
+wb,srw,0.04,1,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,3,0.8153742483272114,rw
+wb,srw,0.04,1,ridge,70,2.9687846141058407,12.73540338293999,0.29925737847894424,0.29925737847894424,1931931.2,3,0.8153742483272114,rw
+wb,srw,0.04,1,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,3,0.8153742483272114,rw
+wb,srw,0.04,1,seasonal,70,6.265357401946468,-84.16421445489125,-1.3307736371940386,-1.3307736371940386,1963516.8,3,0.8153742483272114,rw
+wb,srw,0.04,2,blend,70,3.0592314838164336,10.076803778553439,0.25627925459171297,0.25627925459171297,1932764.0,4,0.592999453328881,rw
+wb,srw,0.04,2,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,2,lgbm,70,3.034001684117727,10.818409714860131,-0.024647396696138944,-0.024647396696138944,1938207.6,4,0.592999453328881,rw
+wb,srw,0.04,2,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,2,ridge,70,2.9687846141058407,12.73540338293999,0.5681906147915344,0.5681906147915344,1926720.0,4,0.592999453328881,rw
+wb,srw,0.04,2,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,2,seasonal,70,6.265357401946468,-84.16421445489125,-1.9843012184360003,-1.9843012184360003,1976180.4,4,0.592999453328881,rw
+wb,srw,0.04,3,blend,70,3.0592314838164336,10.076803778553439,0.25627925459171297,0.25627925459171297,1932764.0,4,0.592999453328881,rw
+wb,srw,0.04,3,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,3,lgbm,70,3.034001684117727,10.818409714860131,-0.024647396696138944,-0.024647396696138944,1938207.6,4,0.592999453328881,rw
+wb,srw,0.04,3,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,3,ridge,70,2.9687846141058407,12.73540338293999,0.5681906147915344,0.5681906147915344,1926720.0,4,0.592999453328881,rw
+wb,srw,0.04,3,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,3,seasonal,70,6.265357401946468,-84.16421445489125,-1.9843012184360003,-1.9843012184360003,1976180.4,4,0.592999453328881,rw
+wb,srw,0.04,6,blend,70,3.0592314838164336,10.076803778553439,0.25627925459171297,0.25627925459171297,1932764.0,4,0.592999453328881,rw
+wb,srw,0.04,6,ets,70,3.4722275363354385,-2.0628218973105032,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,6,lgbm,70,3.034001684117727,10.818409714860131,-0.024647396696138944,-0.024647396696138944,1938207.6,4,0.592999453328881,rw
+wb,srw,0.04,6,mean12,70,4.591228295380674,-34.954783607263344,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,6,ridge,70,2.9687846141058407,12.73540338293999,0.5681906147915344,0.5681906147915344,1926720.0,4,0.592999453328881,rw
+wb,srw,0.04,6,rw,70,3.4020493180454934,0.0,0.0,0.0,1937730.0,4,0.592999453328881,rw
+wb,srw,0.04,6,seasonal,70,6.265357401946468,-84.16421445489125,-1.9843012184360003,-1.9843012184360003,1976180.4,4,0.592999453328881,rw
+wb,thai5,0.0,0,blend,70,2.854537198963199,-0.32077919651103554,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,0,ets,70,2.9052067084115607,-2.101524835843013,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,0,lgbm,70,2.883878904033603,-1.3519735760014417,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,0,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,0,ridge,70,2.9905895814661223,-5.102248160794447,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,0,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,0,seasonal,70,7.065620096534314,-148.31643947337753,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.0,1,blend,70,2.854537198963199,-0.32077919651103554,-0.11898016997167139,-0.11898016997167139,3534200.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,1,ets,70,2.9052067084115607,-2.101524835843013,0.5184135977337111,0.5184135977337111,3511700.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,1,lgbm,70,2.883878904033603,-1.3519735760014417,-0.15864022662889518,-0.15864022662889518,3535600.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,1,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,1,ridge,70,2.9905895814661223,-5.102248160794447,0.1558073654390935,0.1558073654390935,3524500.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,1,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,1,seasonal,70,7.065620096534314,-148.31643947337753,0.8555240793201133,0.8555240793201133,3499800.0,14,-0.6306562238868914,rw
+wb,thai5,0.0,2,blend,70,2.854537198963199,-0.32077919651103554,-0.7705382436260623,-0.7705382436260623,3557200.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,2,ets,70,2.9052067084115607,-2.101524835843013,0.886685552407932,0.886685552407932,3498700.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,2,lgbm,70,2.883878904033603,-1.3519735760014417,-0.3031161473087819,-0.3031161473087819,3540700.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,2,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,2,ridge,70,2.9905895814661223,-5.102248160794447,0.0339943342776204,0.0339943342776204,3528800.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,2,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,2,seasonal,70,7.065620096534314,-148.31643947337753,1.4560906515580736,1.4560906515580736,3478600.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,blend,70,2.854537198963199,-0.32077919651103554,-0.7705382436260623,-0.7705382436260623,3557200.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,ets,70,2.9052067084115607,-2.101524835843013,0.886685552407932,0.886685552407932,3498700.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,lgbm,70,2.883878904033603,-1.3519735760014417,-0.3031161473087819,-0.3031161473087819,3540700.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,ridge,70,2.9905895814661223,-5.102248160794447,0.0339943342776204,0.0339943342776204,3528800.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,3,seasonal,70,7.065620096534314,-148.31643947337753,1.4560906515580736,1.4560906515580736,3478600.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,blend,70,2.854537198963199,-0.32077919651103554,-0.7705382436260623,-0.7705382436260623,3557200.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,ets,70,2.9052067084115607,-2.101524835843013,0.886685552407932,0.886685552407932,3498700.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,lgbm,70,2.883878904033603,-1.3519735760014417,-0.3031161473087819,-0.3031161473087819,3540700.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,ridge,70,2.9905895814661223,-5.102248160794447,0.0339943342776204,0.0339943342776204,3528800.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,15,-0.6666937223947137,rw
+wb,thai5,0.0,6,seasonal,70,7.065620096534314,-148.31643947337753,1.4560906515580736,1.4560906515580736,3478600.0,15,-0.6666937223947137,rw
+wb,thai5,0.005,0,blend,70,2.854537198963199,-0.32077919651103554,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,0,ets,70,2.9052067084115607,-2.101524835843013,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,0,lgbm,70,2.883878904033603,-1.3519735760014417,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,0,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,0,ridge,70,2.9905895814661223,-5.102248160794447,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,0,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,0,seasonal,70,7.065620096534314,-148.31643947337753,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.005,1,blend,70,2.854537198963199,-0.32077919651103554,0.008865439093489696,0.008865439093489696,3529687.05,13,-0.30631873731649006,rw
+wb,thai5,0.005,1,ets,70,2.9052067084115607,-2.101524835843013,0.08583711048159431,0.08583711048159431,3526969.9499999997,13,-0.30631873731649006,rw
+wb,thai5,0.005,1,lgbm,70,2.883878904033603,-1.3519735760014417,-0.39340084985835166,-0.39340084985835166,3543887.05,13,-0.30631873731649006,rw
+wb,thai5,0.005,1,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,13,-0.30631873731649006,rw
+wb,thai5,0.005,1,ridge,70,2.9905895814661223,-5.102248160794447,-0.205042492917847,-0.205042492917847,3537238.0,13,-0.30631873731649006,rw
+wb,thai5,0.005,1,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,13,-0.30631873731649006,rw
+wb,thai5,0.005,1,seasonal,70,7.065620096534314,-148.31643947337753,0.7370722379603505,0.7370722379603505,3503981.3499999996,13,-0.30631873731649006,rw
+wb,thai5,0.005,2,blend,70,2.854537198963199,-0.32077919651103554,-0.32509915014164303,-0.32509915014164303,3541476.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,2,ets,70,2.9052067084115607,-2.101524835843013,0.30460339943342774,0.30460339943342774,3519247.5,13,-0.41443123283995714,rw
+wb,thai5,0.005,2,lgbm,70,2.883878904033603,-1.3519735760014417,-0.6666473087818671,-0.6666473087818671,3553532.65,13,-0.41443123283995714,rw
+wb,thai5,0.005,2,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,2,ridge,70,2.9905895814661223,-5.102248160794447,-0.3464801699716714,-0.3464801699716714,3542230.75,13,-0.41443123283995714,rw
+wb,thai5,0.005,2,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,2,seasonal,70,7.065620096534314,-148.31643947337753,1.1511983002832809,1.1511983002832809,3489362.7,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,blend,70,2.854537198963199,-0.32077919651103554,-0.32509915014164303,-0.32509915014164303,3541476.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,ets,70,2.9052067084115607,-2.101524835843013,0.30460339943342774,0.30460339943342774,3519247.5,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,lgbm,70,2.883878904033603,-1.3519735760014417,-0.6666473087818671,-0.6666473087818671,3553532.65,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,ridge,70,2.9905895814661223,-5.102248160794447,-0.3464801699716714,-0.3464801699716714,3542230.75,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,3,seasonal,70,7.065620096534314,-148.31643947337753,1.1511983002832809,1.1511983002832809,3489362.7,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,blend,70,2.854537198963199,-0.32077919651103554,-0.32509915014164303,-0.32509915014164303,3541476.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,ets,70,2.9052067084115607,-2.101524835843013,0.30460339943342774,0.30460339943342774,3519247.5,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,lgbm,70,2.883878904033603,-1.3519735760014417,-0.6666473087818671,-0.6666473087818671,3553532.65,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,ridge,70,2.9905895814661223,-5.102248160794447,-0.3464801699716714,-0.3464801699716714,3542230.75,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.005,6,seasonal,70,7.065620096534314,-148.31643947337753,1.1511983002832809,1.1511983002832809,3489362.7,13,-0.41443123283995714,rw
+wb,thai5,0.01,0,blend,70,2.854537198963199,-0.32077919651103554,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,0,ets,70,2.9052067084115607,-2.101524835843013,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,0,lgbm,70,2.883878904033603,-1.3519735760014417,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,0,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,0,ridge,70,2.9905895814661223,-5.102248160794447,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,0,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,0,seasonal,70,7.065620096534314,-148.31643947337753,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.01,1,blend,70,2.854537198963199,-0.32077919651103554,-0.13759206798866855,-0.13759206798866855,3534857.0,13,-0.41443123283995714,rw
+wb,thai5,0.01,1,ets,70,2.9052067084115607,-2.101524835843013,0.0050198300283338885,0.0050198300283338885,3529822.8,13,-0.41443123283995714,rw
+wb,thai5,0.01,1,lgbm,70,2.883878904033603,-1.3519735760014417,-0.3022747875354055,-0.3022747875354055,3540670.3,13,-0.41443123283995714,rw
+wb,thai5,0.01,1,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.01,1,ridge,70,2.9905895814661223,-5.102248160794447,-0.15186402266288423,-0.15186402266288423,3535360.8,13,-0.41443123283995714,rw
+wb,thai5,0.01,1,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,13,-0.41443123283995714,rw
+wb,thai5,0.01,1,seasonal,70,7.065620096534314,-148.31643947337753,0.6130084985835746,0.6130084985835746,3508360.8,13,-0.41443123283995714,rw
+wb,thai5,0.01,2,blend,70,2.854537198963199,-0.32077919651103554,-0.48497733711048685,-0.48497733711048685,3547119.7,14,-0.4865062298556019,rw
+wb,thai5,0.01,2,ets,70,2.9052067084115607,-2.101524835843013,-0.012999999999997361,-0.012999999999997361,3530458.9,14,-0.4865062298556019,rw
+wb,thai5,0.01,2,lgbm,70,2.883878904033603,-1.3519735760014417,-0.8538951841359773,-0.8538951841359773,3560142.5,14,-0.4865062298556019,rw
+wb,thai5,0.01,2,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,14,-0.4865062298556019,rw
+wb,thai5,0.01,2,ridge,70,2.9905895814661223,-5.102248160794447,-0.4684645892351222,-0.4684645892351222,3546536.8,14,-0.4865062298556019,rw
+wb,thai5,0.01,2,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,14,-0.4865062298556019,rw
+wb,thai5,0.01,2,seasonal,70,7.065620096534314,-148.31643947337753,0.8689688385269149,0.8689688385269149,3499325.4,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,blend,70,2.854537198963199,-0.32077919651103554,-0.48497733711048685,-0.48497733711048685,3547119.7,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,ets,70,2.9052067084115607,-2.101524835843013,-0.012999999999997361,-0.012999999999997361,3530458.9,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,lgbm,70,2.883878904033603,-1.3519735760014417,-0.8538951841359773,-0.8538951841359773,3560142.5,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,ridge,70,2.9905895814661223,-5.102248160794447,-0.4684645892351222,-0.4684645892351222,3546536.8,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,14,-0.4865062298556019,rw
+wb,thai5,0.01,3,seasonal,70,7.065620096534314,-148.31643947337753,0.8689688385269149,0.8689688385269149,3499325.4,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,blend,70,2.854537198963199,-0.32077919651103554,-0.48497733711048685,-0.48497733711048685,3547119.7,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,ets,70,2.9052067084115607,-2.101524835843013,-0.012999999999997361,-0.012999999999997361,3530458.9,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,lgbm,70,2.883878904033603,-1.3519735760014417,-0.8538951841359773,-0.8538951841359773,3560142.5,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,ridge,70,2.9905895814661223,-5.102248160794447,-0.4684645892351222,-0.4684645892351222,3546536.8,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,14,-0.4865062298556019,rw
+wb,thai5,0.01,6,seasonal,70,7.065620096534314,-148.31643947337753,0.8689688385269149,0.8689688385269149,3499325.4,14,-0.4865062298556019,rw
+wb,thai5,0.02,0,blend,70,2.854537198963199,-0.32077919651103554,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,0,ets,70,2.9052067084115607,-2.101524835843013,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,0,lgbm,70,2.883878904033603,-1.3519735760014417,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,0,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,0,ridge,70,2.9905895814661223,-5.102248160794447,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,0,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,0,seasonal,70,7.065620096534314,-148.31643947337753,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.02,1,blend,70,2.854537198963199,-0.32077919651103554,0.08043059490085513,0.08043059490085513,3527160.8,11,-0.16216874328520064,rw
+wb,thai5,0.02,1,ets,70,2.9052067084115607,-2.101524835843013,0.05328611898016997,0.05328611898016997,3528119.0,11,-0.16216874328520064,rw
+wb,thai5,0.02,1,lgbm,70,2.883878904033603,-1.3519735760014417,-0.27780169971671126,-0.27780169971671126,3539806.4,11,-0.16216874328520064,rw
+wb,thai5,0.02,1,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,11,-0.16216874328520064,rw
+wb,thai5,0.02,1,ridge,70,2.9905895814661223,-5.102248160794447,-0.48363172804533106,-0.48363172804533106,3547072.2,11,-0.16216874328520064,rw
+wb,thai5,0.02,1,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,11,-0.16216874328520064,rw
+wb,thai5,0.02,1,seasonal,70,7.065620096534314,-148.31643947337753,0.3962039660056657,0.3962039660056657,3516014.0,11,-0.16216874328520064,rw
+wb,thai5,0.02,2,blend,70,2.854537198963199,-0.32077919651103554,0.3624249291784729,0.3624249291784729,3517206.4,11,-0.12613124477737828,rw
+wb,thai5,0.02,2,ets,70,2.9052067084115607,-2.101524835843013,-0.006634560906520857,-0.006634560906520857,3530234.2,11,-0.12613124477737828,rw
+wb,thai5,0.02,2,lgbm,70,2.883878904033603,-1.3519735760014417,-0.7422492917847131,-0.7422492917847131,3556201.4000000004,11,-0.12613124477737828,rw
+wb,thai5,0.02,2,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,11,-0.12613124477737828,rw
+wb,thai5,0.02,2,ridge,70,2.9905895814661223,-5.102248160794447,-0.772334277620394,-0.772334277620394,3557263.4,11,-0.12613124477737828,rw
+wb,thai5,0.02,2,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,11,-0.12613124477737828,rw
+wb,thai5,0.02,2,seasonal,70,7.065620096534314,-148.31643947337753,0.387201133144468,0.387201133144468,3516331.8000000003,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,blend,70,2.854537198963199,-0.32077919651103554,0.3624249291784729,0.3624249291784729,3517206.4,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,ets,70,2.9052067084115607,-2.101524835843013,-0.006634560906520857,-0.006634560906520857,3530234.2,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,lgbm,70,2.883878904033603,-1.3519735760014417,-0.7422492917847131,-0.7422492917847131,3556201.4000000004,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,ridge,70,2.9905895814661223,-5.102248160794447,-0.772334277620394,-0.772334277620394,3557263.4,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,11,-0.12613124477737828,rw
+wb,thai5,0.02,3,seasonal,70,7.065620096534314,-148.31643947337753,0.387201133144468,0.387201133144468,3516331.8000000003,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,blend,70,2.854537198963199,-0.32077919651103554,0.3624249291784729,0.3624249291784729,3517206.4,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,ets,70,2.9052067084115607,-2.101524835843013,-0.006634560906520857,-0.006634560906520857,3530234.2,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,lgbm,70,2.883878904033603,-1.3519735760014417,-0.7422492917847131,-0.7422492917847131,3556201.4000000004,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,ridge,70,2.9905895814661223,-5.102248160794447,-0.772334277620394,-0.772334277620394,3557263.4,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,11,-0.12613124477737828,rw
+wb,thai5,0.02,6,seasonal,70,7.065620096534314,-148.31643947337753,0.387201133144468,0.387201133144468,3516331.8000000003,11,-0.12613124477737828,rw
+wb,thai5,0.04,0,blend,70,2.854537198963199,-0.32077919651103554,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,0,ets,70,2.9052067084115607,-2.101524835843013,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,0,lgbm,70,2.883878904033603,-1.3519735760014417,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,0,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,0,ridge,70,2.9905895814661223,-5.102248160794447,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,0,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,0,seasonal,70,7.065620096534314,-148.31643947337753,0.0,0.0,3530000.0,0,,rw
+wb,thai5,0.04,1,blend,70,2.854537198963199,-0.32077919651103554,-0.14228895184135448,-0.14228895184135448,3535022.8,7,0.34235623582431246,rw
+wb,thai5,0.04,1,ets,70,2.9052067084115607,-2.101524835843013,-0.15907082152975033,-0.15907082152975033,3535615.2,7,0.34235623582431246,rw
+wb,thai5,0.04,1,lgbm,70,2.883878904033603,-1.3519735760014417,-0.14225495750708478,-0.14225495750708478,3535021.6,7,0.34235623582431246,rw
+wb,thai5,0.04,1,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,7,0.34235623582431246,rw
+wb,thai5,0.04,1,ridge,70,2.9905895814661223,-5.102248160794447,-0.31814164305948744,-0.31814164305948744,3541230.4,7,0.34235623582431246,rw
+wb,thai5,0.04,1,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,7,0.34235623582431246,rw
+wb,thai5,0.04,1,seasonal,70,7.065620096534314,-148.31643947337753,-0.15444759206798866,-0.15444759206798866,3535452.0,7,0.34235623582431246,rw
+wb,thai5,0.04,2,blend,70,2.854537198963199,-0.32077919651103554,0.02180169971671652,0.02180169971671652,3529230.4,4,0.6666937223947137,rw
+wb,thai5,0.04,2,ets,70,2.9052067084115607,-2.101524835843013,-0.26998300283285853,-0.26998300283285853,3539530.4,4,0.6666937223947137,rw
+wb,thai5,0.04,2,lgbm,70,2.883878904033603,-1.3519735760014417,-0.2609858356940589,-0.2609858356940589,3539212.8000000003,4,0.6666937223947137,rw
+wb,thai5,0.04,2,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,4,0.6666937223947137,rw
+wb,thai5,0.04,2,ridge,70,2.9905895814661223,-5.102248160794447,-0.2817450424929205,-0.2817450424929205,3539945.6,4,0.6666937223947137,rw
+wb,thai5,0.04,2,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,4,0.6666937223947137,rw
+wb,thai5,0.04,2,seasonal,70,7.065620096534314,-148.31643947337753,-0.7989801699716714,-0.7989801699716714,3558204.0,4,0.6666937223947137,rw
+wb,thai5,0.04,3,blend,70,2.854537198963199,-0.32077919651103554,0.02180169971671652,0.02180169971671652,3529230.4,4,0.6666937223947137,rw
+wb,thai5,0.04,3,ets,70,2.9052067084115607,-2.101524835843013,-0.26998300283285853,-0.26998300283285853,3539530.4,4,0.6666937223947137,rw
+wb,thai5,0.04,3,lgbm,70,2.883878904033603,-1.3519735760014417,-0.2609858356940589,-0.2609858356940589,3539212.8000000003,4,0.6666937223947137,rw
+wb,thai5,0.04,3,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,4,0.6666937223947137,rw
+wb,thai5,0.04,3,ridge,70,2.9905895814661223,-5.102248160794447,-0.2817450424929205,-0.2817450424929205,3539945.6,4,0.6666937223947137,rw
+wb,thai5,0.04,3,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,4,0.6666937223947137,rw
+wb,thai5,0.04,3,seasonal,70,7.065620096534314,-148.31643947337753,-0.7989801699716714,-0.7989801699716714,3558204.0,4,0.6666937223947137,rw
+wb,thai5,0.04,6,blend,70,2.854537198963199,-0.32077919651103554,0.02180169971671652,0.02180169971671652,3529230.4,4,0.6666937223947137,rw
+wb,thai5,0.04,6,ets,70,2.9052067084115607,-2.101524835843013,-0.26998300283285853,-0.26998300283285853,3539530.4,4,0.6666937223947137,rw
+wb,thai5,0.04,6,lgbm,70,2.883878904033603,-1.3519735760014417,-0.2609858356940589,-0.2609858356940589,3539212.8000000003,4,0.6666937223947137,rw
+wb,thai5,0.04,6,mean12,70,4.992285658144584,-75.45050293215266,0.0,0.0,3530000.0,4,0.6666937223947137,rw
+wb,thai5,0.04,6,ridge,70,2.9905895814661223,-5.102248160794447,-0.2817450424929205,-0.2817450424929205,3539945.6,4,0.6666937223947137,rw
+wb,thai5,0.04,6,rw,70,2.8454097165370444,0.0,0.0,0.0,3530000.0,4,0.6666937223947137,rw
+wb,thai5,0.04,6,seasonal,70,7.065620096534314,-148.31643947337753,-0.7989801699716714,-0.7989801699716714,3558204.0,4,0.6666937223947137,rw

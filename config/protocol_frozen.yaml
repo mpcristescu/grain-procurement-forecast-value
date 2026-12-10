@@ -1,0 +1,55 @@
+study: Agricultural grain procurement under delayed price information
+version: 1
+seed: 20261204
+primary:
+  panel: wb
+  series: [maize, srw, thai5]
+  analysis_start: "1990-01"
+  development_end: "2015-12"
+  calibration_start: "2006-01"
+  validation_start: "2016-01"
+  validation_end: "2019-12"
+  test_start: "2020-01"
+  test_end: "2025-12"
+  calibration_window: 120
+  min_residuals: 24
+external:
+  panel: eu
+  scope: descriptive, refit all models independently
+  series:
+    - RO|Milling wheat|Muntenia|Departure from silo - after some storage - on truck or other transport means
+  analysis_start: "2017-01"
+  development_end: "2020-12"
+  calibration_start: "2020-07"
+  validation_start: "2021-01"
+  validation_end: "2022-12"
+  test_start: "2023-01"
+  test_end: "2025-12"
+  calibration_window: 72
+  min_residuals: 18
+comparisons:
+  holding_rates: [0.0, 0.005, 0.01, 0.02, 0.04]
+  capacity_months: [0, 1, 2, 3, 6]
+  horizon: 3
+  sensitivity_horizons: [1, 2, 6]
+  full_forecast_horizon: 6
+  holding_rate_reference: 0.01
+  capacity_reference: 2
+  publication_lag: 2
+  sensitivity_lag: 3
+  demand_tonnes_per_month: 100
+  block_lengths: [6, 12]
+  bootstrap_replicates: 3000
+  practical_effect_pp: 0.5
+  subperiods:
+    - ["2020-01", "2022-12"]
+    - ["2023-01", "2025-12"]
+eligibility: Stable quotation, positive observed monthly prices, complete locked windows, and one selected primary quote per family. EU series require one fixed market, stage, product, currency and unit with three observed weeks per month.
+information: Purchase quantities set before month t; prices through t-2 only under the main convention. The observed monthly benchmark settles quantity after the fact. Latest vintages are used.
+calibration: Roll matured relative out-of-sample residuals by horizon; nominal 80 percent central interval and joint two-horizon spread quartile.
+cost: End-of-month inventory, fixed development-median carrier reference in the core; trailing-12 available mean as sensitivity. Zero initial and end inventory. Open-loop rolling horizon with zero terminal stock. No purchase limit or shortage.
+selection: Tree choice minimizes validation MASE averaged over the 3 complete leads and benchmark series. Choose simple and naive inventory policies by equal-series JIT-normalized cost at the reference scenario; lock before held-out evaluation. Lower stock breaks optimizer ties.
+primary_losses: Equally weighted MASE across leads 1 to 3 on common completed origins and incremental procurement cost normalized by matched JIT expenditure. Paired circularity-free moving-block intervals are descriptive. No unadjusted significance claims across cells.
+spread_diagnostic: Two periods, one feasible additional tonne from a common empty state with at least one tonne carryover capacity. Hit events strictly above holding cost. Mechanistic loss is opportunity magnitude times misclassification.
+decision_value: Compare selected tree LP against separately selected naive LP and best simple policy. Oracle headroom is a full-interval bound. Grid classifications use the fixed 0.5 percentage point threshold; avoid continuous threshold claims.
+exclusions: No exogenous covariates, no futures prices, no closed-loop CVaR, no synthetic observations, no farm-price forecast pooling.

@@ -1,0 +1,56 @@
+[
+  {
+    "series": "maize",
+    "month": "2026-09",
+    "monthly_release": 239.6,
+    "historical_workbook": 239.6
+  },
+  {
+    "series": "maize",
+    "month": "2026-10",
+    "monthly_release": 220.3,
+    "historical_workbook": 220.3
+  },
+  {
+    "series": "maize",
+    "month": "2026-11",
+    "monthly_release": 211.8,
+    "historical_workbook": 211.8
+  },
+  {
+    "series": "thai5",
+    "month": "2026-09",
+    "monthly_release": 482.0,
+    "historical_workbook": 482.0
+  },
+  {
+    "series": "thai5",
+    "month": "2026-10",
+    "monthly_release": 489.0,
+    "historical_workbook": 489.0
+  },
+  {
+    "series": "thai5",
+    "month": "2026-11",
+    "monthly_release": 512.0,
+    "historical_workbook": 512.0
+  },
+  {
+    "series": "srw",
+    "month": "2026-09",
+    "monthly_release": 278.6,
+    "historical_workbook": 278.6
+  },
+  {
+    "series": "srw",
+    "month": "2026-10",
+    "monthly_release": 260.3,
+    "historical_workbook": 260.3
+  },
+  {
+    "series": "srw",
+    "month": "2026-11",
+    "monthly_release": 239.4,
+    "historical_workbook": 239.4
+  }
+]

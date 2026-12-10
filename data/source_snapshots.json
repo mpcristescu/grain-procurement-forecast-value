@@ -1,0 +1,16 @@
+{
+  "CMO-Historical-Data-Monthly.xlsx": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "CMO-Pink-Sheet-December-2026.pdf": "d2ba2c7a799b3bf8f4fb42b299e9717cc4cfe1d174dc96bdd927800b7d32d89d",
+  "ec_cereals_api_schema.json": "f643c4541a45393c55a6c5a41ddc7f4fd45755d0414192d9f7937a511b443784",
+  "ec_products.json": "84b41aa85dd2af120ce4d2adc8b983acd468dfe12dbbf3aaf38f936beb054af0",
+  "ec_stages.json": "37a3d638b0837f663691e707a309907675189d9e57b8676c0a5211bca61b9e82",
+  "ec_markets.json": "8222ea3059391eea5c0369427adcab2ab3652904ba58bc7eb82ebfd80822859f",
+  "ec_bulk_RO.json": "d469fffcebcb93018f7eb5919dd1568eb26850a883e86f0434174dfeb2696554",
+  "ec_sample_RO_2025.json": "852c43e52868d8f1aaf8ad767756bd9d807c2d5c9fe81824d53c650747bccf7a",
+  "ec_bulk_FR.json": "24fef8abe300af9618625d905153ee4fedf2121d01826cf25bfda6e3f3ef8561",
+  "ec_sample_FR_2025.json": "3e827cebb40b75b639fd77767b75799e9138c8844a5fed7b5e679cd2e4f416d2",
+  "ec_bulk_DE.json": "bbcd0126cfff106805192ad84a9d9e1851c0bc64238a6da735255e49c428b2f7",
+  "ec_sample_DE_2025.json": "01a3ac4ff9299adca2fee30a4dca538e55c7321eb1e2c3412d2b006f58222426",
+  "ec_bulk_PL.json": "921661b49cd7340a349d428faac80458e2fce64ad7e97ce4ae4a9a099b9bfe6d",
+  "ec_sample_PL_2025.json": "ea28a5a8711f077ea2ac894a1f954283ea29e3c588d8f382e22b7ea5cca6332a"
+}
